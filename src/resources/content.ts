@@ -429,7 +429,7 @@ interface Endpoint {
   context: string | null;                      // system context (max 10k chars)
   is_active: boolean | null;
   ip_allowlist: string[] | null;               // IPv4 only; null/empty = unrestricted
-  expects_media_output: { audio?: boolean; image?: boolean; video?: boolean } | null;
+  expects_media_output: { voice?: boolean; audio?: boolean; music?: boolean; image?: boolean; video?: boolean } | null;
   output_media_format: "base64" | "url" | null;
   transcription_extraction_model: string | null; // second pass for Whisper endpoints
   web_search: boolean;

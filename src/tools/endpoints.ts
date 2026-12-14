@@ -32,7 +32,9 @@ const endpointsPath = (entitySlug: string | undefined, projectId: string) =>
 
 const mediaOutputArg = z
   .object({
-    audio: z.boolean().optional(),
+    audio: z.boolean().optional().describe("Sound effects (legacy TTS endpoints may use this flag for speech)"),
+    voice: z.boolean().optional().describe("Synthesized speech"),
+    music: z.boolean().optional().describe("Generated music"),
     image: z.boolean().optional(),
     video: z.boolean().optional(),
   })
