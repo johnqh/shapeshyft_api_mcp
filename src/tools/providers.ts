@@ -40,6 +40,8 @@ const providerIds = [
   "pika",
   // Audio-generation provider
   "elevenlabs",
+  "deepgram",
+  "self_hosted_audio",
 ] as const;
 
 const providerSchema = z

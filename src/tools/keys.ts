@@ -80,6 +80,8 @@ export function registerKeyTools(server: McpServer) {
           "minimax",
           "pika",
           "elevenlabs",
+          "deepgram",
+          "self_hosted_audio",
         ])
         .describe("Provider this key authenticates against"),
       api_key: z.string().optional().describe("Provider secret; required unless provider is lm_studio"),
