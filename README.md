@@ -1,5 +1,14 @@
 # ShapeShyft API MCP Server
 
+> **Deprecated.** The ShapeShyft API now serves its own MCP server at
+> `https://api.shapeshyft.ai/mcp`, with browser sign-in instead of pasted
+> keys. Its tools, resources, prompts, and skills live in `shapeshyft_api`
+> (`src/mcp/`, `skills/`) and `shapeshyft_service` (`src/mcp/`), next to the
+> routes they wrap; make changes there, not here. Download the plugin from
+> the ShapeShyft dashboard (API Keys) or `GET /mcp/plugin.zip`. This stdio
+> server keeps working for existing installs but receives no new tools.
+
+
 MCP (Model Context Protocol) server that **describes and drives the ShapeShyft API** —
 the LLM structured-output platform where each configured endpoint becomes a REST URL
 that returns schema-conformant JSON.

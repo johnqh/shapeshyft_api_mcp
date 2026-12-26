@@ -1,5 +1,14 @@
 # ShapeShyft API MCP
 
+> **Deprecated.** The ShapeShyft API now serves its own MCP server at
+> `https://api.shapeshyft.ai/mcp`, with browser sign-in instead of pasted
+> keys. Its tools, resources, prompts, and skills live in `shapeshyft_api`
+> (`src/mcp/`, `skills/`) and `shapeshyft_service` (`src/mcp/`), next to the
+> routes they wrap; make changes there, not here. Download the plugin from
+> the ShapeShyft dashboard (API Keys) or `GET /mcp/plugin.zip`. This stdio
+> server keeps working for existing installs but receives no new tools.
+
+
 > **Git policy — never auto-commit or auto-push.** Leave your work in the working tree.
 > Run `git commit`, `git push`, `gh pr create`, or `scripts/push_all.sh` **only when the user
 > explicitly asks in that turn**. Approval for an earlier change does not carry forward, and
